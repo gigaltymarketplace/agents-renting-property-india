@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gigalty – Buy, Sell & Rent Property in India | Verified Real Estate Listings</title>
+<meta name="description" content="Gigalty is a real estate marketplace for India. Browse verified property listings, find licensed real estate agents, and list your home to buy, sell or rent online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Gigalty","description":"Real estate marketplace to buy, sell and rent property in India","areaServed":"IN"}</script>
+<style>
+:root{--bg:#EFF4F2;--card:#fff;--ink:#0F2A2E;--mute:#4D6568;--brand:#0E5E4F;--brand-d:#0A4539;--gold:#F2A900;--line:#D3DFDB;--r:10px}
+@media(prefers-color-scheme:dark){:root{--bg:#0C1A1C;--card:#132629;--ink:#E8F1EF;--mute:#9BB3B3;--brand:#3FB89E;--brand-d:#7ADBC4;--line:#244044}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.6 'Instrument Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:800 1.5rem 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.logo b{color:var(--gold)}
+nav ul{display:flex;gap:22px;list-style:none;padding:0}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-block;border:0;border-radius:var(--r);background:var(--brand);color:#fff;font:600 1rem inherit;font-family:inherit;padding:12px 20px;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--brand-d)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);max-width:13ch;font-weight:800}
+.hero p{max-width:52ch;color:var(--mute);margin:16px 0 28px;font-size:1.1rem}
+.search{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 12px 30px -18px rgba(0,0,0,.35)}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tabs button{border:0;background:none;font:600 1rem inherit;font-family:inherit;padding:8px 18px;border-radius:99px;color:var(--mute);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fields{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px}
+label{font-size:.85rem;color:var(--mute);display:block;margin-bottom:4px}
+input,select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+section{padding:48px 0}
+.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px;gap:12px;flex-wrap:wrap}
+.head h2{font-size:clamp(1.7rem,3.5vw,2.4rem)}
+.count{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.thumb{height:130px;display:grid;place-items:center;position:relative}
+.thumb svg{width:56px;height:56px;fill:none;stroke:#fff;stroke-width:1.6;opacity:.9}
+.tag{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.45);color:#fff;font-size:.78rem;padding:2px 9px;border-radius:99px}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.price{font:800 1.3rem 'Bricolage Grotesque',sans-serif}
+.meta{color:var(--mute);font-size:.92rem}
+.body .btn{margin-top:auto;padding:9px;text-align:center;font-size:.92rem}
+.empty{grid-column:1/-1;padding:40px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:var(--r)}
+.agents{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.agent{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.av{width:52px;height:52px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font:800 1.1rem 'Bricolage Grotesque';flex:none}
+.ok{color:var(--brand);font-size:.85rem;font-weight:600}
+.sell{background:var(--ink);color:var(--bg);border-radius:18px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.sell p{opacity:.8;margin-top:10px}
+.sell form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sell .full{grid-column:1/-1}
+.sell label{color:inherit;opacity:.75}
+.sell input,.sell select{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:inherit}
+.sell option{color:#000}
+.sell .btn{background:var(--gold);color:#1a1a1a}
+#msg{grid-column:1/-1;min-height:1.4em;color:var(--gold)}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.body .btn{width:100%;font-family:inherit;cursor:pointer}
+.leadbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.leadbox p.sub{color:var(--mute);margin-top:10px}
+.leadForm{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.leadForm .full{grid-column:1/-1}
+.leadForm .chk{display:flex;gap:8px;align-items:flex-start;font-size:.85rem;color:var(--mute)}
+.leadForm .chk input{width:auto;margin-top:4px}
+.lmsg{grid-column:1/-1;min-height:1.4em;font-weight:600;color:var(--brand)}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;resize:vertical}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:24px;width:min(480px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h3{font-size:1.4rem;margin-bottom:4px}
+dialog .x{float:right;background:none;border:0;font-size:1.5rem;color:var(--mute);cursor:pointer}
+@media(max-width:760px){.leadbox,.leadForm{grid-template-columns:1fr}.leadbox{padding:22px}}
+@media(max-width:760px){nav ul{display:none}.fields,.sell,.sell form{grid-template-columns:1fr}.sell{padding:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#top">Gigalty<b>.</b></a>
+<ul><li><a href="#listings">Buy</a></li><li><a href="#listings" data-mode="rent">Rent</a></li><li><a href="#sell">Sell</a></li><li><a href="#agents">Agents</a></li><li><a href="#lead">Get a callback</a></li><li><a href="#faq">FAQ</a></li></ul>
+<a class="btn" href="#sell">List property</a>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<h1>Real estate made easy and private.</h1>
+<p>Browse verified listings, talk to licensed agents, and sell or rent your property online across India.</p>
+<form class="search" id="search" role="search">
+<div class="tabs" role="group" aria-label="Listing type">
+<button type="button" data-mode="buy" aria-pressed="true">Buy</button>
+<button type="button" data-mode="rent" aria-pressed="false">Rent</button>
+</div>
+<div class="fields">
+<div><label for="q">City or locality</label><input id="q" placeholder="e.g. Nagpur, Bandra, Whitefield"></div>
+<div><label for="type">Property type</label><select id="type"><option value="">Any</option><option>Apartment</option><option>House</option><option>Plot</option><option>Commercial</option></select></div>
+<div><label for="max">Max budget</label><select id="max"></select></div>
+<div><label for="sort">Sort by</label><select id="sort"><option value="new">Newest</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select></div>
+</div>
+</form>
+</div>
+
+<section id="listings"><div class="wrap">
+<div class="head"><h2 id="ltitle">Properties for sale</h2><span class="count" id="count" aria-live="polite"></span></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="agents"><div class="wrap">
+<div class="head"><h2>Licensed real estate agents</h2></div>
+<div class="agents" id="agentList"></div>
+</div></section>
+
+<section id="lead"><div class="wrap"><div class="leadbox">
+<div><h2>Get a free callback</h2><p class="sub">Tell us what you are looking for. A licensed agent will call you, usually within one working day.</p></div>
+<form class="leadForm" data-src="callback-section"><div class="full"><label>Your name</label><input name="name" required autocomplete="name"></div>
+<div><label>Mobile number</label><input name="phone" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric" placeholder="10-digit number" autocomplete="tel"></div>
+<div><label>Email (optional)</label><input name="email" type="email" autocomplete="email"></div>
+<div><label>I want to</label><select name="interest"><option>Buy a property</option><option>Rent a property</option><option>Sell my property</option><option>Talk to an agent</option></select></div>
+<div><label>City</label><input name="city" placeholder="e.g. Nagpur"></div>
+<div class="full"><label>Message (optional)</label><textarea name="message" rows="2"></textarea></div>
+<label class="chk full"><input type="checkbox" name="consent" required> I agree to be contacted by Gigalty and its agents about my enquiry.</label>
+<button class="btn full" type="submit">Request callback</button>
+<p class="lmsg" role="status"></p></form>
+</div></div></section>
+
+<section id="sell"><div class="wrap"><div class="sell">
+<div><h2>Sell or rent your property</h2><p>List a home, plot or shop in a minute. Your listing appears in the grid above so you can see how it looks.</p></div>
+<form id="sellForm">
+<div class="full"><label for="sTitle">Property title</label><input id="sTitle" required placeholder="2 BHK near Dharampeth"></div>
+<div><label for="sCity">City</label><input id="sCity" required placeholder="Nagpur"></div>
+<div><label for="sPrice">Price (₹)</label><input id="sPrice" type="number" min="1" required></div>
+<div><label for="sType">Type</label><select id="sType"><option>Apartment</option><option>House</option><option>Plot</option><option>Commercial</option></select></div>
+<div><label for="sMode">Listing for</label><select id="sMode"><option value="buy">Sale</option><option value="rent">Rent (per month)</option></select></div>
+<button class="btn full" type="submit">Add my listing</button>
+<p id="msg" role="status"></p>
+</form>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<div class="head"><h2>Questions</h2></div>
+<details><summary>Is it free to list a property?</summary><p>Yes. Listing a property for sale or rent on this demo site costs nothing.</p></details>
+<details><summary>How are agents verified?</summary><p>Each agent shows a registration badge. In your real version, connect this to your RERA or licence check.</p></details>
+<details><summary>Can I rent a house here?</summary><p>Yes. Switch to the Rent tab to see monthly rental listings.</p></details>
+</div></section>
+</main>
+
+<dialog id="dlg"><button class="x" type="button" aria-label="Close" id="dlgx">×</button>
+<h3>Get property details</h3><p class="meta" id="dlgp" style="margin-bottom:12px"></p>
+<form class="leadForm" data-src="property-card"><input type="hidden" name="property"><div class="full"><label>Your name</label><input name="name" required autocomplete="name"></div>
+<div><label>Mobile number</label><input name="phone" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric" placeholder="10-digit number" autocomplete="tel"></div>
+<div><label>Email (optional)</label><input name="email" type="email" autocomplete="email"></div>
+<div><label>I want to</label><select name="interest"><option>Buy a property</option><option>Rent a property</option><option>Sell my property</option><option>Talk to an agent</option></select></div>
+<div><label>City</label><input name="city" placeholder="e.g. Nagpur"></div>
+<div class="full"><label>Message (optional)</label><textarea name="message" rows="2"></textarea></div>
+<label class="chk full"><input type="checkbox" name="consent" required> I agree to be contacted by Gigalty and its agents about my enquiry.</label>
+<button class="btn full" type="submit">Request callback</button>
+<p class="lmsg" role="status"></p></form></dialog>
+
+<footer><div class="wrap"><span>© 2026 Gigalty. Demo project, sample data only.</span><span><a href="#" id="csv">Download leads (CSV)</a> · <a href="#top">Back to top</a></span></div></footer>
+
+<script>
+const inr=n=>n>=1e7?'₹'+(n/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr':n>=1e5?'₹'+(n/1e5).toFixed(1).replace(/\.0$/,'')+' L':'₹'+n.toLocaleString('en-IN');
+const L=[
+{t:'3 BHK in Dharampeth',c:'Nagpur',y:'Apartment',m:'buy',p:8500000,a:'1,450 sq ft'},
+{t:'Corner plot near Wardha Road',c:'Nagpur',y:'Plot',m:'buy',p:4200000,a:'2,400 sq ft'},
+{t:'2 BHK in Bandra West',c:'Mumbai',y:'Apartment',m:'buy',p:32000000,a:'820 sq ft'},
+{t:'Independent villa, Whitefield',c:'Bengaluru',y:'House',m:'buy',p:21500000,a:'3,100 sq ft'},
+{t:'Shop on high street',c:'Pune',y:'Commercial',m:'buy',p:12500000,a:'600 sq ft'},
+{t:'1 BHK near Sitabuldi',c:'Nagpur',y:'Apartment',m:'rent',p:14000,a:'610 sq ft'},
+{t:'2 BHK in Koregaon Park',c:'Pune',y:'Apartment',m:'rent',p:38000,a:'1,050 sq ft'},
+{t:'3 BHK in Indiranagar',c:'Bengaluru',y:'Apartment',m:'rent',p:65000,a:'1,600 sq ft'},
+{t:'Office space, Civil Lines',c:'Nagpur',y:'Commercial',m:'rent',p:55000,a:'1,200 sq ft'},
+{t:'Row house in Wakad',c:'Pune',y:'House',m:'buy',p:9800000,a:'1,800 sq ft'},
+{t:'Studio in Powai',c:'Mumbai',y:'Apartment',m:'rent',p:32000,a:'450 sq ft'},
+{t:'Farm land, Hingna',c:'Nagpur',y:'Plot',m:'buy',p:6500000,a:'1 acre'}
+];
+const hue={Apartment:162,House:205,Plot:36,Commercial:265};
+const icon={Apartment:'<path d="M12 52V14h30v38M42 26h10v26M20 22h4M30 22h4M20 32h4M30 32h4M20 42h4M30 42h4"/>',House:'<path d="M6 32 32 10l26 22M14 28v26h36V28M27 54V38h10v16"/>',Plot:'<path d="M8 20h48v32H8zM8 36h48M32 20v32"/>',Commercial:'<path d="M8 24h48l-4-12H12zM12 24v28h40V24M26 52V38h12v14"/>'};
+const A=[['Anita Deshmukh','Nagpur'],['Rohan Mehta','Mumbai'],['Kavya Rao','Bengaluru'],['Imran Sheikh','Pune'],['Sunita Patil','Nagpur'],['Arjun Nair','Bengaluru']];
+let mode='buy';
+const $=s=>document.querySelector(s);
+const MAX={buy:[['','No limit'],[5e6,'₹50 L'],[1e7,'₹1 Cr'],[2e7,'₹2 Cr'],[4e7,'₹4 Cr']],rent:[['','No limit'],[15000,'₹15,000'],[30000,'₹30,000'],[50000,'₹50,000'],[80000,'₹80,000']]};
+function budget(){$('#max').innerHTML=MAX[mode].map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}
+function render(){
+ const q=$('#q').value.trim().toLowerCase(),ty=$('#type').value,mx=+$('#max').value||Infinity,so=$('#sort').value;
+ let r=L.map((x,i)=>({...x,i})).filter(x=>x.m===mode&&(!ty||x.y===ty)&&x.p<=mx&&(!q||(x.c+' '+x.t).toLowerCase().includes(q)));
+ r.sort((a,b)=>so==='lo'?a.p-b.p:so==='hi'?b.p-a.p:b.i-a.i);
+ $('#ltitle').textContent=mode==='buy'?'Properties for sale':'Properties for rent';
+ $('#count').textContent=r.length+' found';
+ $('#grid').innerHTML=r.length?r.map(x=>`<article class="card"><div class="thumb" style="background:linear-gradient(135deg,hsl(${hue[x.y]} 55% 32%),hsl(${hue[x.y]+30} 50% 20%))"><svg viewBox="0 0 64 64" aria-hidden="true">${icon[x.y]}</svg><span class="tag">${x.y}</span></div><div class="body"><div class="price">${inr(x.p)}${x.m==='rent'?'<small>/mo</small>':''}</div><h3 style="font-size:1.05rem">${x.t}</h3><div class="meta">${x.c} · ${x.a}</div><button type="button" class="btn ghost" data-lead="${x.t}, ${x.c}">Get details</button></div></article>`).join(''):'<div class="empty">No properties match. Try a different city or a higher budget.</div>';
+}
+function setMode(m){mode=m;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===m));budget();render()}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+document.querySelectorAll('nav [data-mode]').forEach(a=>a.addEventListener('click',()=>setMode(a.dataset.mode)));
+['q','type','max','sort'].forEach(id=>$('#'+id).addEventListener('input',render));
+$('#search').onsubmit=e=>{e.preventDefault();$('#listings').scrollIntoView()};
+$('#agentList').innerHTML=A.map(([n,c])=>`<div class="agent"><div class="av">${n.split(' ').map(w=>w[0]).join('')}</div><div><strong>${n}</strong><div class="meta">${c}</div><div class="ok">✓ Registered agent</div></div></div>`).join('');
+$('#sellForm').onsubmit=e=>{e.preventDefault();
+ L.push({t:$('#sTitle').value,c:$('#sCity').value,y:$('#sType').value,m:$('#sMode').value,p:+$('#sPrice').value,a:'Area on request'});
+ setMode($('#sMode').value);$('#q').value='';$('#sellForm').reset();
+ $('#msg').textContent='Added. Scroll up to see your listing first in the grid.';};
+// ---- Leads ----
+// For real leads, create a free form at formspree.io or web3forms.com and paste its URL here.
+const LEAD_ENDPOINT='';
+const getLeads=()=>{try{return JSON.parse(localStorage.getItem('gigalty_leads')||'[]')}catch(e){return[]}};
+async function sendLead(f){
+ const d=Object.fromEntries(new FormData(f));delete d.consent;
+ d.source=f.dataset.src;d.time=new Date().toISOString();
+ try{localStorage.setItem('gigalty_leads',JSON.stringify([...getLeads(),d]))}catch(e){}
+ if(LEAD_ENDPOINT){
+  const r=await fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+  if(!r.ok)throw new Error('failed');
+ }
+}
+document.querySelectorAll('.leadForm').forEach(f=>f.addEventListener('submit',async e=>{
+ e.preventDefault();const m=f.querySelector('.lmsg'),b=f.querySelector('button[type=submit]');
+ b.disabled=true;m.style.color='';m.textContent='Sending…';
+ try{await sendLead(f);m.textContent='Thanks! An agent will call you soon.';f.reset();if(f.closest('dialog'))setTimeout(()=>f.closest('dialog').close(),1500)}
+ catch(err){m.style.color='#c0392b';m.textContent='Could not send. Please check your connection and try again.'}
+ b.disabled=false;
+}));
+const dlg=$('#dlg');
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-lead]');if(!b)return;
+ dlg.querySelector('[name=property]').value=b.dataset.lead;$('#dlgp').textContent=b.dataset.lead;
+ dlg.querySelector('.lmsg').textContent='';dlg.showModal()});
+$('#dlgx').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$('#csv').onclick=e=>{e.preventDefault();const L2=getLeads();if(!L2.length){alert('No leads saved in this browser yet.');return}
+ const k=[...new Set(L2.flatMap(Object.keys))];
+ const csv=[k.join(','),...L2.map(r=>k.map(c=>'"'+String(r[c]??'').replace(/"/g,'""')+'"').join(','))].join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='leads.csv';a.click()};
+budget();render();
+</script>
+</body>
+</html>
